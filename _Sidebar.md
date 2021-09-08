@@ -1,0 +1,1 @@
+This is a test to check how the sidebar look like.
