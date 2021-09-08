@@ -1,3 +1,2 @@
-Welcome to the Group-06 wiki!
-
-This is primarily for recording meetings and a general idea of what we talked about. 
+Met on 09/01/2021: Started with the SRS document and decided to use Python as the programming language for the project.
+Met on 09/08/2021: Talked about the SRS document and how to complete it.
