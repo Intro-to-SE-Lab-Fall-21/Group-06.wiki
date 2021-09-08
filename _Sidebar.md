@@ -1,1 +1,1 @@
-This is a test to check how the sidebar look like.
+This is primarily for recording meetings and a general idea of what we talked about.
