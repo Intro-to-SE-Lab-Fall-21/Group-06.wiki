@@ -14,4 +14,7 @@
 * ### Search by Date
     As a student and/or TA, I should then be able to organize my emails by date, in either ascending or descending order, including when the emails are sorted by a topic.
 
+## User Story 3: Send Emails
+
+As a user, I expect to press a "Send" email after I have finished writing it and greeted with "Message Sent." 
 
