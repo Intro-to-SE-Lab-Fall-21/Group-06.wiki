@@ -17,8 +17,9 @@
 ## User Story 3: Send Emails
 
 * ### Compose:
-    As a user, I expect to see a "Compose E-Mail" button from where I can create my email.
+    As a user, I expect to see a "Compose E-Mail" button from where I can create my email. It should include fields for whom to send, cc, subject, and message.
 
 * ### Send:
     As a user, I expect to press a "Send" email after I have finished writing it and be greeted with "Message Sent." 
+
 
