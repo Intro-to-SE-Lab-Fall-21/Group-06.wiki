@@ -5,7 +5,8 @@
 
 # 09/08/2021 Meeting
 * Met in Lab.
-* Talked about the SRS document and how to complete it.
+* Continued work on the SRS template
+* Used features on Github to get used to it
 
 # 09/10/2021 Meeting
 * Met on Discord
