@@ -27,3 +27,7 @@
 * ### Attachments: 
     As a user, I should be able to add separate attachments along with my emails. These attachments should support text and video files, under an acceptable upload size.
 
+## User Story 5: Receive Emails
+
+* ### Emails:
+    As a user, I expect to receive notifications on my device about new emails in my inbox. I need to be able to see the date/time that the emails were received as well as who sent the emails.
