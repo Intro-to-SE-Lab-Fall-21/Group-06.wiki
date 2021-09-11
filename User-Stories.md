@@ -16,5 +16,9 @@
 
 ## User Story 3: Send Emails
 
-As a user, I expect to press a "Send" email after I have finished writing it and greeted with "Message Sent." 
+* ## Compose:
+    As a user, I expect to see a "Compose E-Mail" button from where I can create my email.
+
+* ## Send:
+    As a user, I expect to press a "Send" email after I have finished writing it and be greeted with "Message Sent." 
 
