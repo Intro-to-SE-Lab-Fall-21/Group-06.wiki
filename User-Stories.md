@@ -24,5 +24,6 @@
 
 ## User Story 4: Add Attachments
 
-* ### As a user, I should be able to add separate attachments along with my emails. These attachments should support text and video files, under an acceptable upload size.
+* ### Attachments: 
+    As a user, I should be able to add separate attachments along with my emails. These attachments should support text and video files, under an acceptable upload size.
 
