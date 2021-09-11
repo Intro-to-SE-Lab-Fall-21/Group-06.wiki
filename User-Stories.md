@@ -3,6 +3,8 @@
 * ### Wrong username/password:
     As a user, if I enter a wrong password, I should get an error stating "Incorrect password or username." and let me reattempt the login.
 
+* ### Correct username/password:
+    As a user, if I enter the login details correctly, I should be redirected to page displaying all my emails.
 
 ## User Story 2: Search Emails
 
