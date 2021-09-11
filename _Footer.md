@@ -1,1 +1,0 @@
-This is an experimentation of the footer in GitHub. 
