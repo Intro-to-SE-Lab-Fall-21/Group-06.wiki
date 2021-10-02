@@ -37,7 +37,7 @@
 * ### Limited attempts:
     As a user, I expect to give a minimum number of attempts to log in to my email, So no one would be able to continually enter in incorrect info until they figure out my password.
 
-*### Email Recovery:
+* ### Email Recovery:
    In the event that the user forgot my password or username, They are able to recover my email. Also if an unauthorized person gain access to my email, the user would quickly get a notification, so the user could change their password. 
 
 ## User Story 7: Multiple Devices Access
