@@ -34,3 +34,7 @@
 * TBD - Sort all relevant emails when given a subject or email address
 ### Forwarding
 * TBD - Able to forward email to another email address, if it exists
+
+## Logout Button
+### Logs out the user when clicked
+* TBD - Brings user back to login page
