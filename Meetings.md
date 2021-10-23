@@ -1,3 +1,12 @@
+# 10/22/2021
+* Met on Discord
+* Worked on completing requirements based on SRS
+* Worked on Test Plan Template
+
+# 10/13/2021 Meeting
+* Met on Discord / in Class
+* Discussed who is responsible for each feature
+
 # 10/01/2021 Meeting
 * Met on Discord
 * Implemented Login w/ Flask Framework
