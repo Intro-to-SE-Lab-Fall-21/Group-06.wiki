@@ -22,7 +22,15 @@
 * TBD - Identifiers (to/subject[optional?]/message[optional?]) fulfilled
 * Email is sent
 ### TBD - User sends an email with incomplete or missing information
-* TBD - 
+* TBD - Stops user from sending email if email address does not exists
+* TBD - if no subject, replaces subject with [Default] instead
+* TBD - if no message, replaces message with [Default] instead
 
 ## Inbox
-### TBD
+### View all emails in a access-able fashion
+* TBD - list of all emails displaced in a column (by sender and subject)
+* TBD - click on an email to view its contents
+### Search and sort emails by subject
+* TBD - Sort all relevant emails when given a subject or email address
+### Forwarding
+* TBD - Able to forward email to another email address, if it exists
