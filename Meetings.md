@@ -1,3 +1,9 @@
+# 10/27/2021
+* Met in Class
+* Discussed results of Sprint 3
+* Discussed what two additional requirements we would implement
+* Assigned tasks in Sprint 4 milestone
+
 # 10/22/2021
 * Met on Discord
 * Worked on completing requirements based on SRS
